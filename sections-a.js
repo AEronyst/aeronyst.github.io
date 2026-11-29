@@ -115,9 +115,9 @@
       const v = ref.current;
       if (!v) return;
       v.muted = true; // React가 muted 속성을 늦게 붙이는 경우가 있어 직접 지정(모바일 자동 재생 조건)
-      const mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+      // 동작 줄이기 설정이어도 배경 쇼릴은 재생(작업자 결정 11-29: 핵심 소개 영상, 소리 없음)
+      const mq = null;
       const sync = function () {
-        if (mq && mq.matches) { v.pause(); return; }
         const p = v.play(); if (p && p.catch) p.catch(function () {}); // 저전력 모드 등에서 거부되면 포스터가 남음
       };
       // 탭 복귀·로딩 완료·첫 조작 때 다시 재생(백그라운드 탭·절전 모드에서 멈춰 포스터만 남는 경우), 디코딩 오류면 다시 불러옴

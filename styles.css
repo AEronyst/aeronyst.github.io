@@ -565,7 +565,6 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-bg-video { display: none; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
