@@ -595,6 +595,15 @@ window.PORTFOLIO_DATA = {
       "hue": 180, "cover": "covers/cat-3d.gif", "filter": "3d",
       "items": [
         {
+          "id": "itm-3d-12",
+          "type": "youtube",
+          "youtubeId": "tCmq2QAydQw",
+          "title": { "ko": "[Xconda] Blocking Board - 다들 헤맬 때, 나는 블로킹부터 잡았다", "en": "[Xconda] Blocking Board - Everyone Took the Wrong Path, Until I Blocked It First" },
+          "role": { "ko": "", "en": "" },
+          "result": { "ko": "Xconda Blocking Board", "en": "Xconda Blocking Board" },
+          "thumbnail": "https://i.ytimg.com/vi/tCmq2QAydQw/hqdefault.jpg"
+        },
+        {
           "id": "itm-3d-11",
           "type": "youtube",
           "youtubeId": "yBueSGCpz3c",
