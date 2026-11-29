@@ -12,8 +12,8 @@ window.PORTFOLIO_DATA = {
       "en": "Seven years of\ncrafted storytelling."
     },
     "sub": {
-      "ko": "광고, 드라마, 라이브커머스, 3D — 매체를 가리지 않고 영상으로 메시지를 만듭니다.",
-      "en": "Advertising, drama, live commerce, 3D — turning ideas into film across every medium."
+      "ko": "광고, 드라마, 라이브커머스, 3D까지. 매체를 가리지 않고 영상으로 메시지를 만듭니다.",
+      "en": "Advertising, drama, live commerce, and 3D. Turning ideas into film across every medium."
     },
     "primaryCta": { "ko": "대표작 보기", "en": "Featured work" },
     "secondaryCta": { "ko": "프로필 다운로드", "en": "Download profile" },
@@ -103,7 +103,7 @@ window.PORTFOLIO_DATA = {
   ],
   "workSection": {
     "title": { "ko": "전체 작업", "en": "All Works" },
-    "sub": { "ko": "광고부터 라이브, 3D·AI까지 — 매체를 넘나드는 작업", "en": "From ads to live streams to 3D and AI — every format" }
+    "sub": { "ko": "광고부터 라이브, 3D·AI까지 매체를 넘나드는 작업", "en": "From ads to live streams to 3D and AI, every format" }
   },
   // 02 전체 작업 필터 탭 — 각 카테고리의 "filter" 값과 연결됩니다.
   "workFilters": [
@@ -354,7 +354,7 @@ window.PORTFOLIO_DATA = {
       "type": "video",
       "url": "uploads/division-zero-highlight.mp4",
       "poster": "uploads/division-zero-poster.jpg",
-      "title": { "ko": "AI 웹드라마 「디비전 제로」 — 곽정환 감독 · 담당 장면 하이라이트", "en": "AI Web Drama 'DIVISION 0' — Dir. Kwak Jung-hwan · My Scenes" },
+      "title": { "ko": "AI 웹드라마 「디비전 제로」 · 곽정환 감독 · 담당 장면 하이라이트", "en": "AI Web Drama 'DIVISION 0' · Dir. Kwak Jung-hwan · My Scenes" },
       "role": { "ko": "AI 영상 생성·장면 연출·3D 블로킹", "en": "AI Video Generation · Scene Direction · 3D Blocking" },
       "result": { "ko": "콘진원 신기술 콘텐츠랩", "en": "KOCCA New Tech Content Lab" }
     },
@@ -617,7 +617,7 @@ window.PORTFOLIO_DATA = {
           "id": "itm-3d-12",
           "type": "youtube",
           "youtubeId": "tCmq2QAydQw",
-          "title": { "ko": "[Xconda] Blocking Board - 생성하기 전에 먼저 본다 — 동선 설계로 한 번에 맞춘 AI 가족 샷", "en": "[Xconda] Blocking Board - Everyone Took the Wrong Path, Until I Blocked It First" },
+          "title": { "ko": "[Xconda] Blocking Board - 생성하기 전에 먼저 본다, 동선 설계로 한 번에 맞춘 AI 가족 샷", "en": "[Xconda] Blocking Board - Everyone Took the Wrong Path, Until I Blocked It First" },
           "role": { "ko": "", "en": "" },
           "result": { "ko": "Xconda Blocking Board", "en": "Xconda Blocking Board" },
           "thumbnail": "https://i.ytimg.com/vi/tCmq2QAydQw/hqdefault.jpg"
@@ -1316,37 +1316,37 @@ window.PORTFOLIO_DATA = {
   ],
   "career": {
     "title": { "ko": "경력", "en": "Career" },
-    "sub": { "ko": "2014 — 현재", "en": "2014 — Present" },
+    "sub": { "ko": "2014 ~ 현재", "en": "2014 to Present" },
     // "highlight": true 인 항목만 기본 화면에 노출되고, 나머지는 「전체 경력 더보기」로 펼쳐집니다.
     "items": [
-      { "highlight": true, "year": { "ko": "2026 — 현재", "en": "2026 — Now" }, "title": { "ko": "큐브베리 — Xconda UI/UX 개발 · 영상 콘텐츠 제작", "en": "Cubeberry — Xconda UI/UX Development · Video Content" }, "body": { "ko": "AI 영상 제작 플랫폼 Xconda의 UI/UX 개발과 영상 콘텐츠 제작을 맡고 있으며, 큐브베리 내 클라이언트 광고 영상 및 외부 영상 제작도 함께 진행 중.", "en": "Developing UI/UX and producing video content for Xconda, an AI video production platform, while also directing client ad films and external video projects at Cubeberry." }, "badge": { "ko": "재직 중", "en": "Current" } },
-      { "highlight": true, "year": "2026.08", "title": { "ko": "2026년 소방안전 콘텐츠 공모전 — 대상", "en": "2026 Fire Safety Content Contest — Grand Prize" }, "body": { "ko": "인천소방본부 2026년 소방안전 콘텐츠 영상분야 대상 수상.", "en": "Grand Prize in the video category at the Incheon Fire Safety HQ 2026 Fire Safety Content Contest." }, "badge": { "ko": "대상", "en": "Award" } },
-      { "year": "2025.05", "title": { "ko": "비플라쉐 — 제품 홍보영상", "en": "Beplache — Product Promo" }, "body": { "ko": "비플라쉐 제품 홍보영상 기획·연출·제작.", "en": "Concept, direction, and production for Beplache's product film." }, "badge": null },
-      { "highlight": true, "year": "2024.12", "title": { "ko": "과학기술정보통신부 × KISA — 블록체인 콘텐츠 영문 자막", "en": "MSIT × KISA — Blockchain Content Subtitles" }, "body": { "ko": "정부 부처 블록체인 콘텐츠의 영문 자막 작업.", "en": "English subtitle work on government blockchain content." }, "badge": { "ko": "정부", "en": "Gov" } },
-      { "year": "2024.12", "title": { "ko": "한국소방안전본부 — 제품 홍보영상", "en": "Korea Fire Safety HQ — Product Promo" }, "body": { "ko": "한국소방안전본부 의뢰 홍보영상 제작.", "en": "Promotional film commissioned by Korea Fire Safety HQ." }, "badge": null },
-      { "year": "2024.06", "title": { "ko": "리버스(Rebirth) — 제품 홍보영상", "en": "Rebirth — Product Promo" }, "body": { "ko": "리버스 브랜드 제품 홍보영상 기획·제작.", "en": "Concept and production for Rebirth product film." }, "badge": null },
-      { "year": "2024.06", "title": { "ko": "안심(Ansim) 도자기 — 제품 홍보영상", "en": "Ansim Ceramics — Product Promo" }, "body": { "ko": "안심 도자기 브랜드 홍보영상 제작.", "en": "Brand film for Ansim Ceramics." }, "badge": null },
-      { "year": "2023.11", "title": { "ko": "위티미티(Wittymitty) — SNS 홍보영상", "en": "Wittymitty — Social Promo" }, "body": { "ko": "위티미티 SNS 채널 홍보영상 제작.", "en": "Social-channel promo film for Wittymitty." }, "badge": null },
-      { "year": "2023.04", "title": { "ko": "스킨바이블 — 피르패드 출시 SNS 홍보영상", "en": "Skinbible — Pirpad Launch SNS Promo" }, "body": { "ko": "스킨바이블 신제품 '피르패드' 런칭 SNS 영상.", "en": "Launch SNS video for Skinbible's Pirpad release." }, "badge": null },
-      { "year": "2023.04", "title": { "ko": "말랑아이디어 — 롤링핏 출시 SNS 홍보영상", "en": "Mallang Idea — Rolling Fit SNS Promo" }, "body": { "ko": "말랑아이디어 '롤링핏' 출시 SNS 홍보영상 제작.", "en": "SNS launch promo for Mallang Idea's Rolling Fit." }, "badge": null },
-      { "year": "2022.12", "title": { "ko": "아리아 스튜디오 — 공간 디자인", "en": "Aria Studio — Space Design" }, "body": { "ko": "아리아 스튜디오 공간 디자인 및 설계.", "en": "Space design and planning for Aria Studio." }, "badge": { "ko": "공간", "en": "Space" } },
-      { "year": "2022.11", "title": { "ko": "일품미각 — 밀키트 홍보영상", "en": "Ilpum Migak — Meal Kit Promo" }, "body": { "ko": "밀키트 브랜드 일품미각 홍보영상 제작.", "en": "Promotional film for meal-kit brand Ilpum Migak." }, "badge": null },
-      { "year": "2022.07", "title": { "ko": "바라바(BARABA) — 애견용품 홍보영상", "en": "BARABA — Pet Goods Promo" }, "body": { "ko": "바라바 애견용품 브랜드 홍보영상 제작.", "en": "Pet-goods brand film for BARABA." }, "badge": null },
-      { "year": "2022.06", "title": { "ko": "이고다(IGODA) — 생활용품 홍보영상", "en": "IGODA — Lifestyle Goods Promo" }, "body": { "ko": "이고다 생활용품 브랜드 홍보영상 제작.", "en": "Lifestyle-goods brand film for IGODA." }, "badge": null },
-      { "highlight": true, "year": "2022.01", "title": { "ko": "니가드키즈4 — 와디즈 펀딩 4.4억 달성", "en": "KneeGuardKids4 — Wadiz ₩440M" }, "body": { "ko": "홍보영상 및 상세페이지 기획·제작. 와디즈 펀딩 4.4억 원 달성.", "en": "Promo film and product detail-page direction; ₩440M raised on Wadiz." }, "badge": { "ko": "₩440M", "en": "₩440M" } },
-      { "year": "2021.07", "title": { "ko": "다니고(DANIGO) — 캠핑용품 홍보영상", "en": "DANIGO — Camping Goods Promo" }, "body": { "ko": "다니고 캠핑용품 브랜드 홍보영상 제작.", "en": "Camping-goods promo film for DANIGO." }, "badge": null },
-      { "year": "2020.09", "title": { "ko": "VT Cosmetics — 베트남 지사 SNS 홍보영상", "en": "VT Cosmetics — Vietnam SNS Promo" }, "body": { "ko": "VT Cosmetics 베트남 지사 SNS 홍보영상 제작.", "en": "SNS promo film for VT Cosmetics' Vietnam office." }, "badge": { "ko": "글로벌", "en": "Global" } },
-      { "highlight": true, "year": "2020.08", "title": { "ko": "차모아(CHAMOA) 클로버 멀티컵홀더 — 와디즈 펀딩 3.8억", "en": "CHAMOA Clover Multi Cup Holder — Wadiz ₩380M" }, "body": { "ko": "기획·제작 디렉팅. 와디즈 펀딩 3.8억 원 달성.", "en": "Concept and production direction; ₩380M raised on Wadiz." }, "badge": { "ko": "₩380M", "en": "₩380M" } },
-      { "highlight": true, "year": "2020.06", "title": { "ko": "대한민국 국방부 — 6·25 전쟁 70주년 기념 영상", "en": "ROK Ministry of National Defense — Korean War 70th Anniversary Film" }, "body": { "ko": "국방부 6·25 전쟁 70주년 기념 영상 제작. 수상.", "en": "70th-anniversary commemorative film for the Ministry of National Defense. Award-winning." }, "badge": { "ko": "수상작", "en": "Award" } },
-      { "year": "2019.04", "title": { "ko": "주식회사 씨에스엔 — 커큐민 홍보영상", "en": "CSN Inc. — Curcumin Promo" }, "body": { "ko": "CSN 커큐민 제품 홍보영상 제작.", "en": "Promotional film for CSN's curcumin product." }, "badge": null },
-      { "highlight": true, "year": "2019.03", "title": { "ko": "상업영화 '공수도' — 캐스팅 디렉터", "en": "Feature 'Gongsudo' — Casting Director" }, "body": { "ko": "상업영화 '공수도' 캐스팅 디렉터로 참여.", "en": "Casting director on the feature 'Gongsudo'." }, "badge": { "ko": "장편 영화", "en": "Feature" } },
-      { "year": "2018.04", "title": { "ko": "본스타컴퍼니 — 콘텐츠 프로듀서 / 캐스팅 디렉터", "en": "Bornstar Company — Content Producer / Casting Director" }, "body": { "ko": "엔터테인먼트 콘텐츠 프로듀싱 및 캐스팅 디렉팅.", "en": "Producing entertainment content and directing casting." }, "badge": null },
-      { "highlight": true, "year": "2017.06", "title": { "ko": "상업영화 '택시운전사' — 로토스코핑", "en": "Feature 'A Taxi Driver' — Rotoscoping" }, "body": { "ko": "장훈 감독, 송강호 주연 '택시운전사' 후반 로토스코핑 작업.", "en": "Rotoscoping post-production on the Jang Hoon feature starring Song Kang-ho." }, "badge": { "ko": "장편 영화", "en": "Feature" } },
-      { "year": "2017.06", "title": { "ko": "훼밀리씨앤디 — 부광여고 내진설계 도면 수정", "en": "Family C&D — Bugwang Girls' HS Seismic Drawings" }, "body": { "ko": "부광여고 내진설계 공사 현장 도면 수정 작업.", "en": "On-site drawing revisions for Bugwang Girls' High School seismic retrofit." }, "badge": null },
-      { "year": "2017.02", "title": { "ko": "노바빈 — Jam2go 'Creator Talk'", "en": "Novabin — Jam2go 'Creator Talk'" }, "body": { "ko": "노바빈 Jam2go 'Creator Talk' 콘텐츠 제작.", "en": "Content production for Novabin's Jam2go 'Creator Talk'." }, "badge": null },
-      { "year": "2015.12", "title": { "ko": "겸재정선미술관 — 미디어 3D 아트 전시", "en": "Gyeomjae Jeong Seon Museum — Media 3D Art Exhibit" }, "body": { "ko": "겸재정선미술관 미디어 3D 아트 전시 참여.", "en": "Participated in a media 3D art exhibition at the Gyeomjae Jeong Seon Museum." }, "badge": { "ko": "전시", "en": "Exhibit" } },
-      { "highlight": true, "year": "2014.11", "title": { "ko": "한국공간디자인협회 공모전 — 특별상", "en": "Korea Spatial Design Awards — Special Prize" }, "body": { "ko": "한국공간디자인 공모전 특별상 수상.", "en": "Special Prize at the Korea Spatial Design Awards." }, "badge": { "ko": "특별상", "en": "Special" } },
-      { "year": "2014.11", "title": { "ko": "광주디자인센터 — 'The Giving Tree' 전시", "en": "Gwangju Design Center — 'The Giving Tree' Exhibit" }, "body": { "ko": "실내디자인 'The Giving Tree' 전시 참여.", "en": "Interior-design exhibit 'The Giving Tree'." }, "badge": { "ko": "전시", "en": "Exhibit" } }
+      { "highlight": true, "year": { "ko": "2026 ~ 현재", "en": "Since 2026" }, "title": { "ko": "큐브베리 · Xconda UI/UX 개발 · 영상 콘텐츠 제작", "en": "Cubeberry · Xconda UI/UX Development · Video Content" }, "body": { "ko": "AI 영상 제작 플랫폼 Xconda의 UI/UX 개발과 영상 콘텐츠 제작을 맡고 있으며, 큐브베리 내 클라이언트 광고 영상 및 외부 영상 제작도 함께 진행 중.", "en": "Developing UI/UX and producing video content for Xconda, an AI video production platform, while also directing client ad films and external video projects at Cubeberry." }, "badge": { "ko": "재직 중", "en": "Current" } },
+      { "highlight": true, "year": "2026.08", "title": { "ko": "2026년 소방안전 콘텐츠 공모전 · 대상", "en": "2026 Fire Safety Content Contest · Grand Prize" }, "body": { "ko": "인천소방본부 2026년 소방안전 콘텐츠 영상분야 대상 수상.", "en": "Grand Prize in the video category at the Incheon Fire Safety HQ 2026 Fire Safety Content Contest." }, "badge": { "ko": "대상", "en": "Award" } },
+      { "year": "2025.05", "title": { "ko": "비플라쉐 · 제품 홍보영상", "en": "Beplache · Product Promo" }, "body": { "ko": "비플라쉐 제품 홍보영상 기획·연출·제작.", "en": "Concept, direction, and production for Beplache's product film." }, "badge": null },
+      { "highlight": true, "year": "2024.12", "title": { "ko": "과학기술정보통신부 × KISA · 블록체인 콘텐츠 영문 자막", "en": "MSIT × KISA · Blockchain Content Subtitles" }, "body": { "ko": "정부 부처 블록체인 콘텐츠의 영문 자막 작업.", "en": "English subtitle work on government blockchain content." }, "badge": { "ko": "정부", "en": "Gov" } },
+      { "year": "2024.12", "title": { "ko": "한국소방안전본부 · 제품 홍보영상", "en": "Korea Fire Safety HQ · Product Promo" }, "body": { "ko": "한국소방안전본부 의뢰 홍보영상 제작.", "en": "Promotional film commissioned by Korea Fire Safety HQ." }, "badge": null },
+      { "year": "2024.06", "title": { "ko": "리버스(Rebirth) · 제품 홍보영상", "en": "Rebirth · Product Promo" }, "body": { "ko": "리버스 브랜드 제품 홍보영상 기획·제작.", "en": "Concept and production for Rebirth product film." }, "badge": null },
+      { "year": "2024.06", "title": { "ko": "안심(Ansim) 도자기 · 제품 홍보영상", "en": "Ansim Ceramics · Product Promo" }, "body": { "ko": "안심 도자기 브랜드 홍보영상 제작.", "en": "Brand film for Ansim Ceramics." }, "badge": null },
+      { "year": "2023.11", "title": { "ko": "위티미티(Wittymitty) · SNS 홍보영상", "en": "Wittymitty · Social Promo" }, "body": { "ko": "위티미티 SNS 채널 홍보영상 제작.", "en": "Social-channel promo film for Wittymitty." }, "badge": null },
+      { "year": "2023.04", "title": { "ko": "스킨바이블 · 피르패드 출시 SNS 홍보영상", "en": "Skinbible · Pirpad Launch SNS Promo" }, "body": { "ko": "스킨바이블 신제품 '피르패드' 런칭 SNS 영상.", "en": "Launch SNS video for Skinbible's Pirpad release." }, "badge": null },
+      { "year": "2023.04", "title": { "ko": "말랑아이디어 · 롤링핏 출시 SNS 홍보영상", "en": "Mallang Idea · Rolling Fit SNS Promo" }, "body": { "ko": "말랑아이디어 '롤링핏' 출시 SNS 홍보영상 제작.", "en": "SNS launch promo for Mallang Idea's Rolling Fit." }, "badge": null },
+      { "year": "2022.12", "title": { "ko": "아리아 스튜디오 · 공간 디자인", "en": "Aria Studio · Space Design" }, "body": { "ko": "아리아 스튜디오 공간 디자인 및 설계.", "en": "Space design and planning for Aria Studio." }, "badge": { "ko": "공간", "en": "Space" } },
+      { "year": "2022.11", "title": { "ko": "일품미각 · 밀키트 홍보영상", "en": "Ilpum Migak · Meal Kit Promo" }, "body": { "ko": "밀키트 브랜드 일품미각 홍보영상 제작.", "en": "Promotional film for meal-kit brand Ilpum Migak." }, "badge": null },
+      { "year": "2022.07", "title": { "ko": "바라바(BARABA) · 애견용품 홍보영상", "en": "BARABA · Pet Goods Promo" }, "body": { "ko": "바라바 애견용품 브랜드 홍보영상 제작.", "en": "Pet-goods brand film for BARABA." }, "badge": null },
+      { "year": "2022.06", "title": { "ko": "이고다(IGODA) · 생활용품 홍보영상", "en": "IGODA · Lifestyle Goods Promo" }, "body": { "ko": "이고다 생활용품 브랜드 홍보영상 제작.", "en": "Lifestyle-goods brand film for IGODA." }, "badge": null },
+      { "highlight": true, "year": "2022.01", "title": { "ko": "니가드키즈4 · 와디즈 펀딩 4.4억 달성", "en": "KneeGuardKids4 · Wadiz ₩440M" }, "body": { "ko": "홍보영상 및 상세페이지 기획·제작. 와디즈 펀딩 4.4억 원 달성.", "en": "Promo film and product detail-page direction; ₩440M raised on Wadiz." }, "badge": { "ko": "₩440M", "en": "₩440M" } },
+      { "year": "2021.07", "title": { "ko": "다니고(DANIGO) · 캠핑용품 홍보영상", "en": "DANIGO · Camping Goods Promo" }, "body": { "ko": "다니고 캠핑용품 브랜드 홍보영상 제작.", "en": "Camping-goods promo film for DANIGO." }, "badge": null },
+      { "year": "2020.09", "title": { "ko": "VT Cosmetics · 베트남 지사 SNS 홍보영상", "en": "VT Cosmetics · Vietnam SNS Promo" }, "body": { "ko": "VT Cosmetics 베트남 지사 SNS 홍보영상 제작.", "en": "SNS promo film for VT Cosmetics' Vietnam office." }, "badge": { "ko": "글로벌", "en": "Global" } },
+      { "highlight": true, "year": "2020.08", "title": { "ko": "차모아(CHAMOA) 클로버 멀티컵홀더 · 와디즈 펀딩 3.8억", "en": "CHAMOA Clover Multi Cup Holder · Wadiz ₩380M" }, "body": { "ko": "기획·제작 디렉팅. 와디즈 펀딩 3.8억 원 달성.", "en": "Concept and production direction; ₩380M raised on Wadiz." }, "badge": { "ko": "₩380M", "en": "₩380M" } },
+      { "highlight": true, "year": "2020.06", "title": { "ko": "대한민국 국방부 · 6·25 전쟁 70주년 기념 영상", "en": "ROK Ministry of National Defense · Korean War 70th Anniversary Film" }, "body": { "ko": "국방부 6·25 전쟁 70주년 기념 영상 제작. 수상.", "en": "70th-anniversary commemorative film for the Ministry of National Defense. Award-winning." }, "badge": { "ko": "수상작", "en": "Award" } },
+      { "year": "2019.04", "title": { "ko": "주식회사 씨에스엔 · 커큐민 홍보영상", "en": "CSN Inc. · Curcumin Promo" }, "body": { "ko": "CSN 커큐민 제품 홍보영상 제작.", "en": "Promotional film for CSN's curcumin product." }, "badge": null },
+      { "highlight": true, "year": "2019.03", "title": { "ko": "상업영화 '공수도' · 캐스팅 디렉터", "en": "Feature 'Gongsudo' · Casting Director" }, "body": { "ko": "상업영화 '공수도' 캐스팅 디렉터로 참여.", "en": "Casting director on the feature 'Gongsudo'." }, "badge": { "ko": "장편 영화", "en": "Feature" } },
+      { "year": "2018.04", "title": { "ko": "본스타컴퍼니 · 콘텐츠 프로듀서 / 캐스팅 디렉터", "en": "Bornstar Company · Content Producer / Casting Director" }, "body": { "ko": "엔터테인먼트 콘텐츠 프로듀싱 및 캐스팅 디렉팅.", "en": "Producing entertainment content and directing casting." }, "badge": null },
+      { "highlight": true, "year": "2017.06", "title": { "ko": "상업영화 '택시운전사' · 로토스코핑", "en": "Feature 'A Taxi Driver' · Rotoscoping" }, "body": { "ko": "장훈 감독, 송강호 주연 '택시운전사' 후반 로토스코핑 작업.", "en": "Rotoscoping post-production on the Jang Hoon feature starring Song Kang-ho." }, "badge": { "ko": "장편 영화", "en": "Feature" } },
+      { "year": "2017.06", "title": { "ko": "훼밀리씨앤디 · 부광여고 내진설계 도면 수정", "en": "Family C&D · Bugwang Girls' HS Seismic Drawings" }, "body": { "ko": "부광여고 내진설계 공사 현장 도면 수정 작업.", "en": "On-site drawing revisions for Bugwang Girls' High School seismic retrofit." }, "badge": null },
+      { "year": "2017.02", "title": { "ko": "노바빈 · Jam2go 'Creator Talk'", "en": "Novabin · Jam2go 'Creator Talk'" }, "body": { "ko": "노바빈 Jam2go 'Creator Talk' 콘텐츠 제작.", "en": "Content production for Novabin's Jam2go 'Creator Talk'." }, "badge": null },
+      { "year": "2015.12", "title": { "ko": "겸재정선미술관 · 미디어 3D 아트 전시", "en": "Gyeomjae Jeong Seon Museum · Media 3D Art Exhibit" }, "body": { "ko": "겸재정선미술관 미디어 3D 아트 전시 참여.", "en": "Participated in a media 3D art exhibition at the Gyeomjae Jeong Seon Museum." }, "badge": { "ko": "전시", "en": "Exhibit" } },
+      { "highlight": true, "year": "2014.11", "title": { "ko": "한국공간디자인협회 공모전 · 특별상", "en": "Korea Spatial Design Awards · Special Prize" }, "body": { "ko": "한국공간디자인 공모전 특별상 수상.", "en": "Special Prize at the Korea Spatial Design Awards." }, "badge": { "ko": "특별상", "en": "Special" } },
+      { "year": "2014.11", "title": { "ko": "광주디자인센터 · 'The Giving Tree' 전시", "en": "Gwangju Design Center · 'The Giving Tree' Exhibit" }, "body": { "ko": "실내디자인 'The Giving Tree' 전시 참여.", "en": "Interior-design exhibit 'The Giving Tree'." }, "badge": { "ko": "전시", "en": "Exhibit" } }
     ]
   },
   "contact": {

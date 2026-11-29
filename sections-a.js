@@ -182,7 +182,7 @@
 
   window.SectionHead = function SectionHead({ num, label, title, sub, lang }) {
     return h("div", { className: "section-head" },
-      h("p", { className: "eyebrow" }, num, " — ", label),
+      h("p", { className: "eyebrow" }, num, " · ", label),
       h("h2", { className: "section-title" }, t(title, lang)),
       sub && h("p", { className: "section-sub" }, t(sub, lang))
     );

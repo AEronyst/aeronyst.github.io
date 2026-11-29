@@ -226,7 +226,7 @@
     };
     return h("section", { className: "contact", id: "contact" },
       h("div", { className: "container" },
-        h("p", { className: "eyebrow" }, "04 — ", lang === "ko" ? "문의" : "Contact"),
+        h("p", { className: "eyebrow" }, "04 · ", lang === "ko" ? "문의" : "Contact"),
         h("h2", { className: "contact-title" }, t(data.contact.title, lang)),
         h("p", { className: "contact-sub" }, t(data.contact.sub, lang)),
         h("div", { className: "cta-row" },
