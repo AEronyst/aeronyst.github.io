@@ -542,6 +542,22 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
   }
   .filter-tabs::-webkit-scrollbar { display: none; }
 
+  /* 대표작·전체 작업: 모바일도 2열(강조 카드 구분 없이), 카드 안 요소는 콤팩트하게 */
+  .featured-grid, .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+  .feat-card, .feat-card:nth-child(-n+2), .feat-card:first-child { grid-column: auto; }
+  .result-badge { left: 6px; top: 6px; max-width: calc(100% - 12px); padding: 3px 7px; font-size: 10px; }
+  .play-btn, .work-media .play-btn { width: 38px; height: 38px; padding: 11px 9px 11px 12px; }
+  .feat-body, .work-body { padding-top: 8px; gap: 5px; }
+  .feat-cat, .work-cat { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .feat-title, .feat-card:nth-child(-n+2) .feat-title, .work-title {
+    font-size: 13.5px; line-height: 1.38;
+    display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
+    min-height: calc(13.5px * 1.38 * 2);
+  }
+  .feat-title button { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .role-tags { flex-wrap: nowrap; overflow: hidden; gap: 4px; mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .role-tags li { flex: none; font-size: 10px; padding: 2px 6px; border-radius: 5px; }
+
   .lb-overlay { padding-inline: 0; }
   .lb-dialog { width: 100%; min-width: 0; }
   .lb-topbar, .lb-info { padding-inline: 16px; }
@@ -552,9 +568,6 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
 }
 
 @media (max-width: 560px) {
-  .featured-grid, .work-grid { grid-template-columns: 1fr; }
-  .feat-card:first-child { grid-column: auto; }
-  .work-grid { gap: 28px; }
   .cap-grid { grid-template-columns: 1fr; }
   .cap-card { padding: 22px 20px; }
   .career-row { grid-template-columns: 1fr auto; gap: 4px 12px; padding: 18px 0; }
