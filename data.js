@@ -1,7 +1,7 @@
 window.PORTFOLIO_DATA = {
   "meta": {
     "name": { "ko": "최종현", "en": "Jonghyun Choi" },
-    "role": { "ko": "크리에이티브 영상 프로듀서 · 3D 아티스트", "en": "Creative Video Producer · 3D Artist" },
+    "role": { "ko": "크리에이티브 영상 프로듀서 · AI 아티스트", "en": "Creative Video Producer · AI Artist" },
     "email": "aeronyst@gmail.com",
     "location": { "ko": "인천, 대한민국", "en": "Seoul, Republic of Korea" }
   },
