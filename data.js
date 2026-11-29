@@ -8,8 +8,8 @@ window.PORTFOLIO_DATA = {
   "hero": {
     "eyebrow": { "ko": "Portfolio · 2026", "en": "Portfolio · 2026" },
     "headline": {
-      "ko": "이야기를 만드는\n7년의 경험.",
-      "en": "Seven years of\ncrafted storytelling."
+      "ko": "이야기를 만드는\n9년의 경험.",
+      "en": "Nine years of\ncrafted storytelling."
     },
     "sub": {
       "ko": "광고, 드라마, 라이브커머스, 3D까지. 매체를 가리지 않고 영상으로 메시지를 만듭니다.",
@@ -34,7 +34,7 @@ window.PORTFOLIO_DATA = {
     }
   },
   "stats": [
-    { "value": "7+", "label": { "ko": "년의 경력", "en": "Years experience" } },
+    { "value": "9+", "label": { "ko": "년의 경력", "en": "Years experience" } },
     { "value": { "ko": "12.5억", "en": "12.5억" }, "label": { "ko": "원 펀딩 달성", "en": "Funded" } },
     { "value": "200+", "label": { "ko": "프로젝트", "en": "Projects shipped" } },
     { "value": "360°", "label": { "ko": "기획→연출→후반", "en": "End‑to‑end production" } }
@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
   "about": {
     "title": { "ko": "소개", "en": "About" },
     "body": {
-      "ko": "기획, 연출, 촬영, 편집, 3D까지 한 사람의 손에서 흐름이 끊기지 않는 작업을 추구합니다. 광고에서 출발해 드라마·뮤직비디오, 라이브커머스, 메타버스 3D 비주얼라이제이션까지 매체의 경계를 넘나들며 7년 동안 200개 이상의 프로젝트를 완성했습니다.",
-      "en": "I make films where the thread of an idea isn't broken between hands. Starting in advertising and moving through drama, music videos, live commerce, and 3D metaverse visualization, I've shipped 200+ projects in 7 years across every format."
+      "ko": "기획, 연출, 촬영, 편집, 3D까지 한 사람의 손에서 흐름이 끊기지 않는 작업을 추구합니다. 광고에서 출발해 드라마·뮤직비디오, 라이브커머스, 메타버스 3D 비주얼라이제이션까지 매체의 경계를 넘나들며 9년 동안 200개 이상의 프로젝트를 완성했습니다.",
+      "en": "I make films where the thread of an idea isn't broken between hands. Starting in advertising and moving through drama, music videos, live commerce, and 3D metaverse visualization, I've shipped 200+ projects in 9 years across every format."
     }
   },
   "capabilitiesSection": {
