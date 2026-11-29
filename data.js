@@ -98,8 +98,7 @@ window.PORTFOLIO_DATA = {
     "itm-ad-4",
     "itm-etc-01",
     "itm-3d-10",
-    "itm-3d-11",
-    "itm-ai-01"
+    "itm-3d-11"
   ],
   "workSection": {
     "title": { "ko": "전체 작업", "en": "All Works" },
