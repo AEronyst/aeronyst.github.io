@@ -23,6 +23,7 @@
     let src;
     if (item.type === "youtube") src = window.ytThumb(item.youtubeId, hi ? "maxresdefault" : "hqdefault");
     else if (item.type === "image") src = item.poster || item.url;
+    else if (item.type === "video") src = item.poster;   // 직접 올린 mp4는 포스터 이미지로 썸네일
     if (!src) return h("div", { className: "thumb-fallback" });
 
     const fallback = function (e) {
@@ -101,23 +102,61 @@
     );
   };
 
-  window.Hero = function Hero({ data, lang }) {
+  // Hero 배경 영상 — 소리 없이 은은하게 반복 재생.
+  // ▼ 실제 파일만 넣으면 바로 동작합니다:
+  //   assets/showreel-bg.mp4     (배경 루프 영상, 소리 없음)
+  //   assets/showreel-poster.jpg (로딩 전·저전력 모드·동작 줄이기 설정에서 보이는 정지 화면)
+  //   경로를 바꾸려면 data.js의 hero.background.video / hero.background.poster를 고치세요.
+  window.HeroBackground = function HeroBackground({ bg }) {
+    const ref = React.useRef(null);
+    const video = (bg && bg.video) || "assets/showreel-bg.mp4";
+    const poster = (bg && bg.poster) || "assets/showreel-poster.jpg";
+    React.useEffect(function () {
+      const v = ref.current;
+      if (!v) return;
+      v.muted = true; // React가 muted 속성을 늦게 붙이는 경우가 있어 직접 지정(모바일 자동 재생 조건)
+      const mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
+      const sync = function () {
+        if (mq && mq.matches) { v.pause(); return; }
+        const p = v.play(); if (p && p.catch) p.catch(function () {}); // 저전력 모드 등에서 거부되면 포스터가 남음
+      };
+      sync();
+      if (mq && mq.addEventListener) mq.addEventListener("change", sync);
+      return function () { if (mq && mq.removeEventListener) mq.removeEventListener("change", sync); };
+    }, []);
+    return h("div", { className: "hero-bg", "aria-hidden": true, style: { backgroundImage: "url(\"" + poster + "\")" } },
+      h("video", {
+        ref: ref, className: "hero-bg-video",
+        autoPlay: true, muted: true, loop: true, playsInline: true,
+        preload: "auto", poster: poster, tabIndex: -1,
+        disablePictureInPicture: true
+      }, h("source", { src: video, type: "video/mp4" })),
+      h("div", { className: "hero-scrim" })
+    );
+  };
+
+  window.Hero = function Hero({ data, lang, openLightbox }) {
     const hero = data.hero;
-    return h("header", { className: "hero" },
-      h("div", { className: "container" },
-        h("div", { className: "hero-grid" },
-          h("div", { className: "hero-copy" },
-            h("p", { className: "eyebrow" }, t(data.meta.name, lang), " · ", t(data.meta.role, lang)),
-            h("h1", { className: "hero-title" }, t(hero.headline, lang)),
-            h("p", { className: "hero-lede" }, t(hero.sub, lang)),
-            h("div", { className: "cta-row" },
-              h("button", { className: "btn btn--primary", onClick: function () { window.scrollToId("featured"); } },
-                t(hero.primaryCta, lang), " →"),
-              h("button", { className: "btn btn--ghost", onClick: function () { window.print(); } },
-                t(hero.secondaryCta, lang), " ↗")
-            )
-          ),
-          h(window.Showreel, { reel: hero.showreel, lang: lang })
+    const reel = hero.showreel;
+    // 「전체 쇼릴 보기」 — 기존 라이트박스로 소리 포함 전체 쇼릴 재생(mp4가 있으면 mp4, 없으면 YouTube)
+    const reelItem = reel && (reel.video
+      ? { id: "showreel", type: "video", url: t(reel.video, lang), poster: reel.poster, title: reel.label }
+      : reel.youtubeId ? { id: "showreel", type: "youtube", youtubeId: reel.youtubeId, title: reel.label } : null);
+    return h("header", { className: "hero hero--cinematic" },
+      h(window.HeroBackground, { bg: hero.background }),
+      h("div", { className: "container hero-inner" },
+        h("div", { className: "hero-copy" },
+          h("p", { className: "eyebrow" }, t(data.meta.name, lang), " · ", t(data.meta.role, lang)),
+          h("h1", { className: "hero-title" }, t(hero.headline, lang)),
+          h("p", { className: "hero-lede" }, t(hero.sub, lang)),
+          h("div", { className: "cta-row" },
+            h("button", { className: "btn btn--primary", onClick: function () { window.scrollToId("featured"); } },
+              t(hero.primaryCta, lang), " →"),
+            reelItem && openLightbox && h("button", { className: "btn btn--reel", onClick: function () { openLightbox([reelItem], 0); } },
+              lang === "ko" ? "전체 쇼릴 보기 ▶" : "Watch Showreel ▶"),
+            h("button", { className: "btn btn--ghost", onClick: function () { window.print(); } },
+              t(hero.secondaryCta, lang), " ↗")
+          )
         ),
         h("dl", { className: "stats" },
           data.stats.map(function (s, i) {

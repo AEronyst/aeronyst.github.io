@@ -20,8 +20,16 @@ window.PORTFOLIO_DATA = {
     // ▼ 쇼릴(Showreel) — 아래 youtubeId를 실제 쇼릴 영상 ID로 교체하세요.
     //   (현재는 임시 플레이스홀더로 《천년의 사랑》 영상을 연결해 두었습니다.)
     //   예: https://youtu.be/AbCdEfGhIjK → "AbCdEfGhIjK"
+    // ▼ Hero 배경 영상(소리 없음·자동 반복). 파일만 이 경로에 넣으면 바로 동작합니다.
+    //   권장: 1920×1080(또는 1280×720) · H.264 · 24~30fps · 15~30초 루프 · 오디오 트랙 없음 · 10MB 안팎
+    "background": {
+      "video": "assets/showreel-bg.mp4",
+      "poster": "assets/showreel-poster.jpg"
+    },
     "showreel": {
-      "youtubeId": "wtYUG0sGWEA", // TODO: Showreel 2026 YouTube ID 교체 (현재 대표작 《천년의 사랑》과 같은 영상 — 임시)
+      // 「전체 쇼릴 보기」: 자기소개 영상 → 쇼릴(Hero 배경과 같은 편집, BGM 포함). 언어별 파일
+      "video": { "ko": "uploads/showreel-full-ko.mp4", "en": "uploads/showreel-full-en.mp4" },
+      "poster": "uploads/showreel-full-poster.jpg",
       "label": { "ko": "Showreel 2026", "en": "Showreel 2026" }
     }
   },
@@ -86,6 +94,7 @@ window.PORTFOLIO_DATA = {
   },
   "featured": [
     "itm-etc-4",
+    "itm-drama-dz",
     "itm-ad-4",
     "itm-etc-01",
     "itm-3d-10",
@@ -339,6 +348,16 @@ window.PORTFOLIO_DATA = {
       "title": { "ko": "드라마 · 영화 · 뮤직비디오", "en": "Drama · Film · MV" },
       "hue": 220, "cover": "covers/cat-drama.png", "filter": "drama",
       "items": [
+    // 디비전 제로 — 최종 편집·색보정본(DI)에서 내 담당 컷만 모은 하이라이트(현재 무음). 원본: Premiere 프로젝트 DZ_portfolio_highlight.prproj
+    {
+      "id": "itm-drama-dz",
+      "type": "video",
+      "url": "uploads/division-zero-highlight.mp4",
+      "poster": "uploads/division-zero-poster.jpg",
+      "title": { "ko": "AI 웹드라마 「디비전 제로」 — 곽정환 감독 · 담당 장면 하이라이트", "en": "AI Web Drama 'DIVISION 0' — Dir. Kwak Jung-hwan · My Scenes" },
+      "role": { "ko": "AI 영상 생성·장면 연출·3D 블로킹", "en": "AI Video Generation · Scene Direction · 3D Blocking" },
+      "result": { "ko": "콘진원 신기술 콘텐츠랩", "en": "KOCCA New Tech Content Lab" }
+    },
     {
       "id": "itm-etc-01",
       "type": "youtube",

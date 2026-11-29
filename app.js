@@ -14,7 +14,7 @@ window.App = function App() {
   return h(React.Fragment, null,
     h(window.Nav, { lang: lang, setLang: setLang, data: data }),
     h("main", null,
-      h(window.Hero, { data: data, lang: lang }),
+      h(window.Hero, { data: data, lang: lang, openLightbox: openLightbox }),
       h(window.Featured, { data: data, lang: lang, works: works, openLightbox: openLightbox }),
       h(window.WorkGrid, { data: data, lang: lang, works: works, openLightbox: openLightbox }),
       h(window.Capabilities, { data: data, lang: lang }),
