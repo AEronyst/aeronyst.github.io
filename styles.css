@@ -197,13 +197,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .hero-bg-video {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; pointer-events: none;
-  opacity: 0.55;
+  opacity: 1;
 }
 .hero-scrim {
   position: absolute; inset: 0;
+  /* 영상은 불투명(포스터가 비치지 않게) — 어둡게 하는 건 맨 아래 45% 막이 담당 */
   background:
     linear-gradient(90deg, rgba(10,10,12,0.82) 0%, rgba(10,10,12,0.45) 55%, rgba(10,10,12,0.15) 100%),
-    linear-gradient(180deg, rgba(10,10,12,0.55) 0%, rgba(10,10,12,0) 30%, rgba(10,10,12,0.35) 62%, rgba(10,10,12,0.92) 100%);
+    linear-gradient(180deg, rgba(10,10,12,0.55) 0%, rgba(10,10,12,0) 30%, rgba(10,10,12,0.35) 62%, rgba(10,10,12,0.92) 100%),
+    linear-gradient(rgba(10,10,12,0.45), rgba(10,10,12,0.45));
 }
 .hero-inner { position: relative; width: 100%; min-width: 0; }
 .hero--cinematic .hero-copy { max-width: 760px; }
@@ -521,7 +523,7 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
   .nav-link { padding: 10px 12px; font-size: 15px; }
 
   .hero--cinematic { display: block; min-height: 0; padding: 56px 0 32px; }
-  .hero-scrim { background: linear-gradient(180deg, rgba(10,10,12,0.72) 0%, rgba(10,10,12,0.5) 45%, rgba(10,10,12,0.92) 100%); }
+  .hero-scrim { background: linear-gradient(180deg, rgba(10,10,12,0.72) 0%, rgba(10,10,12,0.5) 45%, rgba(10,10,12,0.92) 100%), linear-gradient(rgba(10,10,12,0.45), rgba(10,10,12,0.45)); }
   .hero--cinematic .hero-lede { margin-bottom: 24px; }
   .hero--cinematic .stats { margin-top: 32px; }
   .hero--cinematic .stat:nth-child(even) { border-left-color: rgba(255,255,255,0.14); }
