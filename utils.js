@@ -76,3 +76,45 @@ window.showToast = function showToast(msg) {
   clearTimeout(window.__toastT);
   window.__toastT = setTimeout(function () { el.classList.remove("show"); }, 1800);
 };
+
+window.scrollToId = function scrollToId(id) {
+  const el = document.getElementById(id);
+  if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+};
+
+window.parseYouTubeId = function parseYouTubeId(url) {
+  if (!url) return null;
+  const s = url.trim();
+  if (/^[a-zA-Z0-9_-]{11}$/.test(s)) return s;
+  const m = s.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/|v\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+  return m ? m[1] : null;
+};
+
+window.ytThumb = function ytThumb(id, size) {
+  return "https://i.ytimg.com/vi/" + id + "/" + (size || "hqdefault") + ".jpg";
+};
+
+window.ytEmbedUrl = function ytEmbedUrl(id, lang) {
+  const en = lang === "en";
+  return "https://www.youtube.com/embed/" + id +
+    "?autoplay=1&rel=0&playsinline=1&hl=" + (en ? "en-US" : "ko-KR") +
+    "&gl=" + (en ? "US" : "KR") + "&cc_lang_pref=" + lang;
+};
+
+// categories → 필터·카테고리 정보가 붙은 단일 작업 목록
+window.collectWorks = function collectWorks(data) {
+  const out = [];
+  (data.categories || []).forEach(function (c) {
+    (c.items || []).forEach(function (it) {
+      if (it.type === "youtube" && !it.youtubeId) return;
+      out.push(Object.assign({}, it, { filter: c.filter || "all", catTitle: c.title }));
+    });
+  });
+  return out;
+};
+
+// "기획·연출·촬영" → ["기획", "연출", "촬영"]
+window.splitRoles = function splitRoles(text) {
+  if (!text) return [];
+  return text.split(/[·,\/]/).map(function (s) { return s.trim(); }).filter(Boolean);
+};

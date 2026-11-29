@@ -29,9 +29,17 @@
   "type": "youtube",
   "youtubeId": "유튜브_영상_ID",
   "title": { "ko": "제목", "en": "Title" },
+  "role": { "ko": "기획·연출·촬영", "en": "Planning·Directing·Camera" },   // 역할 태그 (· 로 구분)
+  "result": { "ko": "와디즈 4.4억 달성", "en": "₩440M on Wadiz" },          // 성과 배지 (비우면 숨김)
   "thumbnail": "https://i.ytimg.com/vi/유튜브_영상_ID/hqdefault.jpg"
 }
 ```
+
+> - 카테고리의 `"filter"` 값(`ad`, `3d`, `drama`, `live`, `event`)이 「전체 작업」 필터 탭을 정합니다.
+> - 「대표작」은 `featured` 배열에 작업 `id`를 넣은 순서대로 표시됩니다.
+> - 첫 화면 쇼릴은 `hero.showreel.youtubeId`를 교체하세요.
+> - 경력 항목에 `"highlight": true`를 넣으면 기본 화면에 노출됩니다.
+> - GIF 등 큰 이미지는 `"poster"`(가벼운 JPG)를 지정하면 목록에서는 포스터만, 클릭 시 원본을 불러옵니다.
 
 **이미지 · 동영상 파일**
 ```js
