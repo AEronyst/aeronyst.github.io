@@ -167,7 +167,7 @@
 
   function CareerRow({ it, lang }) {
     return h("li", { className: "career-row" + (it.highlight ? " career-row--key" : "") },
-      h("span", { className: "career-year" }, it.year),
+      h("span", { className: "career-year" }, t(it.year, lang)),
       h("div", { className: "career-content" },
         h("p", { className: "career-title" }, t(it.title, lang)),
         h("p", { className: "career-body" }, t(it.body, lang))

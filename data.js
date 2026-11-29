@@ -598,7 +598,7 @@ window.PORTFOLIO_DATA = {
           "id": "itm-3d-12",
           "type": "youtube",
           "youtubeId": "tCmq2QAydQw",
-          "title": { "ko": "[Xconda] Blocking Board - 다들 헤맬 때, 나는 블로킹부터 잡았다", "en": "[Xconda] Blocking Board - Everyone Took the Wrong Path, Until I Blocked It First" },
+          "title": { "ko": "[Xconda] Blocking Board - 생성하기 전에 먼저 본다 — 동선 설계로 한 번에 맞춘 AI 가족 샷", "en": "[Xconda] Blocking Board - Everyone Took the Wrong Path, Until I Blocked It First" },
           "role": { "ko": "", "en": "" },
           "result": { "ko": "Xconda Blocking Board", "en": "Xconda Blocking Board" },
           "thumbnail": "https://i.ytimg.com/vi/tCmq2QAydQw/hqdefault.jpg"
@@ -1300,6 +1300,7 @@ window.PORTFOLIO_DATA = {
     "sub": { "ko": "2014 — 현재", "en": "2014 — Present" },
     // "highlight": true 인 항목만 기본 화면에 노출되고, 나머지는 「전체 경력 더보기」로 펼쳐집니다.
     "items": [
+      { "highlight": true, "year": { "ko": "2026 — 현재", "en": "2026 — Now" }, "title": { "ko": "큐브베리 — Xconda UI/UX 개발 · 영상 콘텐츠 제작", "en": "Cubeberry — Xconda UI/UX Development · Video Content" }, "body": { "ko": "AI 영상 제작 플랫폼 Xconda의 UI/UX 개발과 영상 콘텐츠 제작을 맡고 있으며, 큐브베리 내 클라이언트 광고 영상 및 외부 영상 제작도 함께 진행 중.", "en": "Developing UI/UX and producing video content for Xconda, an AI video production platform, while also directing client ad films and external video projects at Cubeberry." }, "badge": { "ko": "재직 중", "en": "Current" } },
       { "highlight": true, "year": "2026.08", "title": { "ko": "2026년 소방안전 콘텐츠 공모전 — 대상", "en": "2026 Fire Safety Content Contest — Grand Prize" }, "body": { "ko": "인천소방본부 2026년 소방안전 콘텐츠 영상분야 대상 수상.", "en": "Grand Prize in the video category at the Incheon Fire Safety HQ 2026 Fire Safety Content Contest." }, "badge": { "ko": "대상", "en": "Award" } },
       { "year": "2025.05", "title": { "ko": "비플라쉐 — 제품 홍보영상", "en": "Beplache — Product Promo" }, "body": { "ko": "비플라쉐 제품 홍보영상 기획·연출·제작.", "en": "Concept, direction, and production for Beplache's product film." }, "badge": null },
       { "highlight": true, "year": "2024.12", "title": { "ko": "과학기술정보통신부 × KISA — 블록체인 콘텐츠 영문 자막", "en": "MSIT × KISA — Blockchain Content Subtitles" }, "body": { "ko": "정부 부처 블록체인 콘텐츠의 영문 자막 작업.", "en": "English subtitle work on government blockchain content." }, "badge": { "ko": "정부", "en": "Gov" } },
