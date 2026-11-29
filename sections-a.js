@@ -120,9 +120,19 @@
         if (mq && mq.matches) { v.pause(); return; }
         const p = v.play(); if (p && p.catch) p.catch(function () {}); // 저전력 모드 등에서 거부되면 포스터가 남음
       };
+      // 탭 복귀·로딩 완료·첫 조작 때 다시 재생(백그라운드 탭·절전 모드에서 멈춰 포스터만 남는 경우), 디코딩 오류면 다시 불러옴
+      const onVis = function () { if (!document.hidden) sync(); };
+      const onErr = function () { setTimeout(function () { v.load(); sync(); }, 1500); };
       sync();
       if (mq && mq.addEventListener) mq.addEventListener("change", sync);
-      return function () { if (mq && mq.removeEventListener) mq.removeEventListener("change", sync); };
+      document.addEventListener("visibilitychange", onVis);
+      v.addEventListener("canplay", sync); v.addEventListener("error", onErr, true);
+      window.addEventListener("pointerdown", sync, { once: true }); window.addEventListener("scroll", sync, { once: true, passive: true });
+      return function () {
+        if (mq && mq.removeEventListener) mq.removeEventListener("change", sync);
+        document.removeEventListener("visibilitychange", onVis);
+        v.removeEventListener("canplay", sync); v.removeEventListener("error", onErr, true);
+      };
     }, []);
     return h("div", { className: "hero-bg", "aria-hidden": true, style: { backgroundImage: "url(\"" + poster + "\")" } },
       h("video", {
