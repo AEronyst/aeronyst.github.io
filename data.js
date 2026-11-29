@@ -21,7 +21,7 @@ window.PORTFOLIO_DATA = {
     //   (현재는 임시 플레이스홀더로 《천년의 사랑》 영상을 연결해 두었습니다.)
     //   예: https://youtu.be/AbCdEfGhIjK → "AbCdEfGhIjK"
     "showreel": {
-      "youtubeId": "wtYUG0sGWEA", // TODO: 쇼릴 영상 ID로 교체
+      "youtubeId": "wtYUG0sGWEA", // TODO: Showreel 2026 YouTube ID 교체 (현재 대표작 《천년의 사랑》과 같은 영상 — 임시)
       "label": { "ko": "Showreel 2026", "en": "Showreel 2026" }
     }
   },
@@ -106,7 +106,7 @@ window.PORTFOLIO_DATA = {
     { "id": "event", "label": { "ko": "행사·공간", "en": "Events · Space" } }
   ],
   // 각 작업 항목 필드 안내
-  //   "role":   역할 태그. 가운뎃점(·)으로 구분하면 태그가 나뉩니다. 예) { "ko": "기획·연출·촬영", "en": "Planning·Directing·Camera" }
+  //   "role":   역할 태그. 가운뎃점(·)으로 구분하면 태그가 나뉩니다. 예) { "ko": "기획·연출·촬영", "en": "Planning · Directing · Camera" }
   //   "result": 성과/클라이언트 한 줄. 비워 두면 카드에 표시되지 않습니다. 예) { "ko": "와디즈 4.4억 달성", "en": "₩440M on Wadiz" }
   //   "poster": (이미지 항목 전용) 목록용 가벼운 썸네일 경로. 원본 GIF는 클릭 시에만 로드됩니다.
   "categories": [
@@ -147,7 +147,7 @@ window.PORTFOLIO_DATA = {
       "type": "youtube",
       "youtubeId": "qIQQdu_Bibk",
       "title": { "ko": "차모아 클로버 차량용 멀티컵홀더", "en": "Chamoa Clover Multi Cup Holder" },
-      "role": { "ko": "기획·연출·촬영·편집", "en": "Planning·Directing·Camera·Edit" },
+      "role": { "ko": "기획·연출·촬영·편집", "en": "Planning · Directing · Camera · Edit" },
       "result": { "ko": "와디즈 펀딩 3.8억 달성", "en": "₩380M raised on Wadiz" },
       "thumbnail": "https://i.ytimg.com/vi/qIQQdu_Bibk/hqdefault.jpg"
     },
@@ -174,8 +174,8 @@ window.PORTFOLIO_DATA = {
       "id": "itm-ad-01",
       "type": "youtube",
       "youtubeId": "OWQLFBGERyQ",
-      "title": { "ko": "VT 마스크 팩 기획·촬영·편집", "en": "VT Mask Pack Planning·Filming·Editing" },
-      "role": { "ko": "기획·촬영·편집", "en": "Planning·Camera·Edit" },
+      "title": { "ko": "VT 마스크 팩 기획·촬영·편집", "en": "VT Mask Pack Planning · Filming · Editing" },
+      "role": { "ko": "기획·촬영·편집", "en": "Planning · Camera · Edit" },
       "result": { "ko": "VT Cosmetics", "en": "VT Cosmetics" },
       "thumbnail": "https://i.ytimg.com/vi/OWQLFBGERyQ/hqdefault.jpg"
     },
@@ -344,7 +344,7 @@ window.PORTFOLIO_DATA = {
       "type": "youtube",
       "youtubeId": "YYZxwz_tUGs",
       "title": { "ko": "2020년 6·25전쟁 70주년 UCC 수상작 \"이젠 저희가 지켜내겠습니다\"", "en": "2020 Korean War 70th Anniversary UCC Award" },
-      "role": { "ko": "기획·연출·촬영·편집", "en": "Planning·Directing·Camera·Edit" },
+      "role": { "ko": "기획·연출·촬영·편집", "en": "Planning · Directing · Camera · Edit" },
       "result": { "ko": "국방부 6·25 70주년 UCC 수상작", "en": "MND Korean War 70th UCC Award" },
       "thumbnail": "https://i.ytimg.com/vi/YYZxwz_tUGs/hqdefault.jpg"
     },
@@ -608,8 +608,8 @@ window.PORTFOLIO_DATA = {
           "type": "youtube",
           "youtubeId": "yBueSGCpz3c",
           "title": { "ko": "[Xconda] Flexboard - Just one cut", "en": "[Xconda] Flexboard - Just one cut" },
-          "role": { "ko": "연출·AI·편집", "en": "Directing·AI·Edit" },
-          "result": { "ko": "Xconda Flexboard", "en": "Xconda Flexboard" },
+          "role": { "ko": "연출·AI·편집", "en": "Directing · AI · Edit" },
+          "result": { "ko": "프로덕트 3D · AI 필름", "en": "Product 3D · AI Film" },
           "thumbnail": "https://i.ytimg.com/vi/yBueSGCpz3c/hqdefault.jpg"
         },
         {
@@ -617,7 +617,7 @@ window.PORTFOLIO_DATA = {
           "type": "youtube",
           "youtubeId": "wtYUG0sGWEA",
           "title": { "ko": "[AI x 리얼 캐스팅] 단 한 컷의 촬영도 없는 5분 사극 서사 : 《천년의 사랑》", "en": "[AI x Real Casting] A 5-Min Historical Epic with Zero Real Footage : 《A Thousand Years of Love》" },
-          "role": { "ko": "기획·연출·AI·편집", "en": "Planning·Directing·AI·Edit" },
+          "role": { "ko": "기획·연출·AI·편집", "en": "Planning · Directing · AI · Edit" },
           "result": { "ko": "실사 촬영 0컷 · AI × 리얼 캐스팅", "en": "Zero live-action shots · AI × real cast" },
           "thumbnail": "https://i.ytimg.com/vi/wtYUG0sGWEA/hqdefault.jpg"
         },
@@ -662,7 +662,7 @@ window.PORTFOLIO_DATA = {
           "type": "youtube",
           "youtubeId": "D_DViWqBXLM",
           "title": { "ko": "생성형 AI로만 만들어 본 삼성 갤럭시 S26 광고", "en": "Samsung Galaxy S26 Ad Made Only with Generative AI" },
-          "role": { "ko": "기획·AI·편집", "en": "Planning·AI·Edit" },
+          "role": { "ko": "기획·AI·편집", "en": "Planning · AI · Edit" },
           "result": { "ko": "생성형 AI 100% 제작", "en": "100% generative AI" },
           "thumbnail": "https://i.ytimg.com/vi/D_DViWqBXLM/hqdefault.jpg"
         },
@@ -702,7 +702,7 @@ window.PORTFOLIO_DATA = {
           "url": "uploads/니가드키즈4 3D 애니메니션 및 재질 작업.gif",
           "poster": "uploads/posters/니가드키즈4 3D 애니메니션 및 재질 작업.jpg",
           "filename": "니가드키즈4 3D 애니메니션 및 재질 작업.gif",
-          "title": { "ko": "니가드키즈4 3D 애니메이션 및 재질 작업", "en": "NeeGuard Kids4 3D Animation & Material Work" },
+          "title": { "ko": "니가드키즈4 3D 애니메이션 및 재질 작업", "en": "KneeGuardKids4 3D Animation & Material Work" },
           "role": { "ko": "", "en": "" },
           "result": { "ko": "", "en": "" }
         },
@@ -932,10 +932,11 @@ window.PORTFOLIO_DATA = {
     },
     {
       "id": "itm-etc-4",
+      "catTitle": { "ko": "광고 · 브랜디드 콘텐츠", "en": "Advertising · Branded" }, // 카드에 표시할 카테고리 라벨(선택)
       "type": "youtube",
       "youtubeId": "Y9-H5ibHlO8",
       "title": { "ko": "[차모아] 니가드키즈4 사용설명서", "en": "Chamoa KneeGuardKids4 Manual" },
-      "role": { "ko": "기획·연출·촬영·3D", "en": "Planning·Directing·Camera·3D" },
+      "role": { "ko": "기획·연출·촬영·3D", "en": "Planning · Directing · Camera · 3D" },
       "result": { "ko": "와디즈 펀딩 4.4억 달성", "en": "₩440M raised on Wadiz" },
       "thumbnail": "https://i.ytimg.com/vi/Y9-H5ibHlO8/hqdefault.jpg"
     },
@@ -1312,7 +1313,7 @@ window.PORTFOLIO_DATA = {
       { "year": "2022.11", "title": { "ko": "일품미각 — 밀키트 홍보영상", "en": "Ilpum Migak — Meal Kit Promo" }, "body": { "ko": "밀키트 브랜드 일품미각 홍보영상 제작.", "en": "Promotional film for meal-kit brand Ilpum Migak." }, "badge": null },
       { "year": "2022.07", "title": { "ko": "바라바(BARABA) — 애견용품 홍보영상", "en": "BARABA — Pet Goods Promo" }, "body": { "ko": "바라바 애견용품 브랜드 홍보영상 제작.", "en": "Pet-goods brand film for BARABA." }, "badge": null },
       { "year": "2022.06", "title": { "ko": "이고다(IGODA) — 생활용품 홍보영상", "en": "IGODA — Lifestyle Goods Promo" }, "body": { "ko": "이고다 생활용품 브랜드 홍보영상 제작.", "en": "Lifestyle-goods brand film for IGODA." }, "badge": null },
-      { "highlight": true, "year": "2022.01", "title": { "ko": "니가드키즈4 — 와디즈 펀딩 4.4억 달성", "en": "Nigaard Kids 4 — Wadiz ₩440M" }, "body": { "ko": "홍보영상 및 상세페이지 기획·제작. 와디즈 펀딩 4.4억 원 달성.", "en": "Promo film and product detail-page direction; ₩440M raised on Wadiz." }, "badge": { "ko": "₩440M", "en": "₩440M" } },
+      { "highlight": true, "year": "2022.01", "title": { "ko": "니가드키즈4 — 와디즈 펀딩 4.4억 달성", "en": "KneeGuardKids4 — Wadiz ₩440M" }, "body": { "ko": "홍보영상 및 상세페이지 기획·제작. 와디즈 펀딩 4.4억 원 달성.", "en": "Promo film and product detail-page direction; ₩440M raised on Wadiz." }, "badge": { "ko": "₩440M", "en": "₩440M" } },
       { "year": "2021.07", "title": { "ko": "다니고(DANIGO) — 캠핑용품 홍보영상", "en": "DANIGO — Camping Goods Promo" }, "body": { "ko": "다니고 캠핑용품 브랜드 홍보영상 제작.", "en": "Camping-goods promo film for DANIGO." }, "badge": null },
       { "year": "2020.09", "title": { "ko": "VT Cosmetics — 베트남 지사 SNS 홍보영상", "en": "VT Cosmetics — Vietnam SNS Promo" }, "body": { "ko": "VT Cosmetics 베트남 지사 SNS 홍보영상 제작.", "en": "SNS promo film for VT Cosmetics' Vietnam office." }, "badge": { "ko": "글로벌", "en": "Global" } },
       { "highlight": true, "year": "2020.08", "title": { "ko": "차모아(CHAMOA) 클로버 멀티컵홀더 — 와디즈 펀딩 3.8억", "en": "CHAMOA Clover Multi Cup Holder — Wadiz ₩380M" }, "body": { "ko": "기획·제작 디렉팅. 와디즈 펀딩 3.8억 원 달성.", "en": "Concept and production direction; ₩380M raised on Wadiz." }, "badge": { "ko": "₩380M", "en": "₩380M" } },

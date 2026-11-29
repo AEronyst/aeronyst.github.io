@@ -107,7 +107,7 @@ window.collectWorks = function collectWorks(data) {
   (data.categories || []).forEach(function (c) {
     (c.items || []).forEach(function (it) {
       if (it.type === "youtube" && !it.youtubeId) return;
-      out.push(Object.assign({}, it, { filter: c.filter || "all", catTitle: c.title }));
+      out.push(Object.assign({}, it, { filter: c.filter || "all", catTitle: it.catTitle || c.title }));
     });
   });
   return out;
@@ -117,4 +117,15 @@ window.collectWorks = function collectWorks(data) {
 window.splitRoles = function splitRoles(text) {
   if (!text) return [];
   return text.split(/[·,\/]/).map(function (s) { return s.trim(); }).filter(Boolean);
+};
+
+// 「전체」 탭용 — 필터 순서대로 한 개씩 번갈아 꺼내 고르게 섞음 (각 분야 안의 순서는 유지)
+window.interleaveWorks = function interleaveWorks(works, filterIds) {
+  const buckets = filterIds.map(function (id) { return works.filter(function (w) { return w.filter === id; }); });
+  const rest = works.filter(function (w) { return filterIds.indexOf(w.filter) === -1; });
+  const out = [];
+  for (let i = 0; buckets.some(function (b) { return i < b.length; }); i++) {
+    buckets.forEach(function (b) { if (i < b.length) out.push(b[i]); });
+  }
+  return out.concat(rest);
 };

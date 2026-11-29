@@ -12,7 +12,10 @@
     });
     const active = filters.some(function (f) { return f.id === filter; }) ? filter : "all";
     const list = React.useMemo(function () {
-      return active === "all" ? works : works.filter(function (w) { return w.filter === active; });
+      if (active === "all") {
+        return window.interleaveWorks(works, filters.map(function (f) { return f.id; }).filter(function (id) { return id !== "all"; }));
+      }
+      return works.filter(function (w) { return w.filter === active; });
     }, [works, active]);
     const shown = list.slice(0, limit);
 
