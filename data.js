@@ -189,7 +189,6 @@ window.PORTFOLIO_DATA = {
       "title": { "ko": "VT 마스크 팩 기획·촬영·편집", "en": "VT Mask Pack Planning · Filming · Editing" },
       "role": { "ko": "기획·촬영·편집", "en": "Planning · Camera · Edit" },
       "result": { "ko": "VT Cosmetics", "en": "VT Cosmetics" },
-      "alsoIn": ["intl"], // 베트남 지사 SNS 영상 — 「글로벌」 탭에도 함께 표시
       "thumbnail": "https://i.ytimg.com/vi/OWQLFBGERyQ/hqdefault.jpg"
     },
     {
