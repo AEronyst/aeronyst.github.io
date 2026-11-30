@@ -107,8 +107,9 @@ window.collectWorks = function collectWorks(data) {
   (data.categories || []).forEach(function (c) {
     (c.items || []).forEach(function (it) {
       if (it.type === "youtube" && !it.youtubeId) return;
-      const f = c.filter || "all";
-      out.push(Object.assign({}, it, { filter: f, filters: [f].concat(it.alsoIn || []), catTitle: it.catTitle || c.title }));
+      const cf = c.filters || [c.filter || "all"];   // 카테고리 단위 다중 분류(첫 값이 기본)
+      const fs = cf.concat(it.alsoIn || []).filter(function (x, i, a) { return a.indexOf(x) === i; });
+      out.push(Object.assign({}, it, { filter: cf[0], filters: fs, catTitle: it.catTitle || c.title }));
     });
   });
   return out;

@@ -118,7 +118,8 @@ window.PORTFOLIO_DATA = {
   // 각 작업 항목 필드 안내
   //   "role":   역할 태그. 가운뎃점(·)으로 구분하면 태그가 나뉩니다. 예) { "ko": "기획·연출·촬영", "en": "Planning · Directing · Camera" }
   //   "result": 성과/클라이언트 한 줄. 비워 두면 카드에 표시되지 않습니다. 예) { "ko": "와디즈 4.4억 달성", "en": "₩440M on Wadiz" }
-  //   "alsoIn": 다른 필터 탭에도 함께 보이게 할 때. 예) ["intl"]  (「전체」 탭에는 한 번만 표시)
+  //   "alsoIn": 이 작업만 다른 필터 탭에도 함께 보이게 할 때. 예) ["intl"]  (「전체」 탭에는 한 번만 표시)
+  //   카테고리 전체를 여러 탭에 걸려면 카테고리에 "filters": ["ad", "intl"] (첫 값이 기본 분류)
   //   "poster": (이미지 항목 전용) 목록용 가벼운 썸네일 경로. 원본 GIF는 클릭 시에만 로드됩니다.
   "categories": [
     {
@@ -763,7 +764,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "cat-intl",
       "title": { "ko": "글로벌 콘텐츠 지원", "en": "International Support" },
-      "hue": 150, "cover": "covers/cat-intl.png", "filter": "intl",
+      "hue": 150, "cover": "covers/cat-intl.png", "filters": ["ad", "intl"], // 첫 값이 기본 분류(「전체」 정렬 기준), 나머지 탭에도 함께 표시
       "items": [
 
     // 1. sk플래닛
