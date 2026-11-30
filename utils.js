@@ -107,11 +107,15 @@ window.collectWorks = function collectWorks(data) {
   (data.categories || []).forEach(function (c) {
     (c.items || []).forEach(function (it) {
       if (it.type === "youtube" && !it.youtubeId) return;
-      out.push(Object.assign({}, it, { filter: c.filter || "all", catTitle: it.catTitle || c.title }));
+      const f = c.filter || "all";
+      out.push(Object.assign({}, it, { filter: f, filters: [f].concat(it.alsoIn || []), catTitle: it.catTitle || c.title }));
     });
   });
   return out;
 };
+
+// 해당 필터 탭에 보일 작업인지(기본 분류 + alsoIn)
+window.inFilter = function inFilter(w, id) { return (w.filters || [w.filter]).indexOf(id) !== -1; };
 
 // "기획·연출·촬영" → ["기획", "연출", "촬영"]
 window.splitRoles = function splitRoles(text) {

@@ -8,14 +8,14 @@
     const [limit, setLimit] = React.useState(PAGE);
 
     const filters = (data.workFilters || []).filter(function (f) {
-      return f.id === "all" || works.some(function (w) { return w.filter === f.id; });
+      return f.id === "all" || works.some(function (w) { return window.inFilter(w, f.id); });
     });
     const active = filters.some(function (f) { return f.id === filter; }) ? filter : "all";
     const list = React.useMemo(function () {
       if (active === "all") {
         return window.interleaveWorks(works, filters.map(function (f) { return f.id; }).filter(function (id) { return id !== "all"; }));
       }
-      return works.filter(function (w) { return w.filter === active; });
+      return works.filter(function (w) { return window.inFilter(w, active); });
     }, [works, active]);
     const shown = list.slice(0, limit);
 
@@ -26,7 +26,7 @@
         h(window.SectionHead, { num: "02", label: lang === "ko" ? "전체 작업" : "All Works", title: data.workSection.title, sub: data.workSection.sub, lang: lang }),
         h("div", { className: "filter-tabs", role: "tablist", "aria-label": lang === "ko" ? "작업 분류" : "Work filter" },
           filters.map(function (f) {
-            const count = f.id === "all" ? works.length : works.filter(function (w) { return w.filter === f.id; }).length;
+            const count = f.id === "all" ? works.length : works.filter(function (w) { return window.inFilter(w, f.id); }).length;
             return h("button", {
               key: f.id, role: "tab", "aria-selected": active === f.id,
               className: "filter-tab" + (active === f.id ? " is-active" : ""),

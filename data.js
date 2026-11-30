@@ -112,11 +112,13 @@ window.PORTFOLIO_DATA = {
     { "id": "3d", "label": { "ko": "3D·AI", "en": "3D · AI" } },
     { "id": "drama", "label": { "ko": "드라마·영화·예능", "en": "Drama · Film · Variety" } },
     { "id": "live", "label": { "ko": "라이브", "en": "Live" } },
-    { "id": "event", "label": { "ko": "행사·공간", "en": "Events · Space" } }
+    { "id": "event", "label": { "ko": "행사·공간", "en": "Events · Space" } },
+    { "id": "intl", "label": { "ko": "글로벌", "en": "Global" } }
   ],
   // 각 작업 항목 필드 안내
   //   "role":   역할 태그. 가운뎃점(·)으로 구분하면 태그가 나뉩니다. 예) { "ko": "기획·연출·촬영", "en": "Planning · Directing · Camera" }
   //   "result": 성과/클라이언트 한 줄. 비워 두면 카드에 표시되지 않습니다. 예) { "ko": "와디즈 4.4억 달성", "en": "₩440M on Wadiz" }
+  //   "alsoIn": 다른 필터 탭에도 함께 보이게 할 때. 예) ["intl"]  (「전체」 탭에는 한 번만 표시)
   //   "poster": (이미지 항목 전용) 목록용 가벼운 썸네일 경로. 원본 GIF는 클릭 시에만 로드됩니다.
   "categories": [
     {
@@ -186,6 +188,7 @@ window.PORTFOLIO_DATA = {
       "title": { "ko": "VT 마스크 팩 기획·촬영·편집", "en": "VT Mask Pack Planning · Filming · Editing" },
       "role": { "ko": "기획·촬영·편집", "en": "Planning · Camera · Edit" },
       "result": { "ko": "VT Cosmetics", "en": "VT Cosmetics" },
+      "alsoIn": ["intl"], // 베트남 지사 SNS 영상 — 「글로벌」 탭에도 함께 표시
       "thumbnail": "https://i.ytimg.com/vi/OWQLFBGERyQ/hqdefault.jpg"
     },
     {
@@ -760,7 +763,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "cat-intl",
       "title": { "ko": "글로벌 콘텐츠 지원", "en": "International Support" },
-      "hue": 150, "cover": "covers/cat-intl.png", "filter": "ad",
+      "hue": 150, "cover": "covers/cat-intl.png", "filter": "intl",
       "items": [
 
     // 1. sk플래닛
