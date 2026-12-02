@@ -648,7 +648,7 @@ window.PORTFOLIO_DATA = {
           "type": "youtube",
           "youtubeId": "oOTX4WafxJA",
           "title": { "ko": "[AI 생성 영상] 내가 머물고 싶은 곳", "en": "[AI Generated Video] A Place I Want to Stay" },
-          "role": { "ko": "", "en": "" },
+          "role": { "ko": "기획·연출·AI·편집", "en": "Planning · Directing · AI · Edit" },
           "result": { "ko": "인천소방본부 대상", "en": "Incheon Fire HQ Grand Prize" },
           "thumbnail": "https://i.ytimg.com/vi/oOTX4WafxJA/hqdefault.jpg"
         },

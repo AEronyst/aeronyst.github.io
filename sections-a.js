@@ -29,11 +29,13 @@
     const fallback = function (e) {
       const img = e.currentTarget;
       if (item.type === "youtube" && img.src.indexOf("maxresdefault") !== -1) {
-        img.src = window.ytThumb(item.youtubeId, "hqdefault");
+        img.src = window.ytThumb(item.youtubeId, "hqdefault"); img.setAttribute("data-hq", "1");
       }
     };
+    // 4:3 hqdefault는 위아래 검은 띠가 있어 CSS에서 살짝 확대(data-hq)
+    const isHq = function (s) { return item.type === "youtube" && s.indexOf("hqdefault") !== -1; };
     return h("img", {
-      src: src, alt: alt,
+      src: src, alt: alt, "data-hq": isHq(src) ? "1" : null,
       loading: eager ? "eager" : "lazy",
       decoding: "async",
       onError: fallback,

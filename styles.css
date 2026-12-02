@@ -300,6 +300,8 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
   transition: transform 0.6s var(--ease);
 }
+.feat-media img[data-hq], .work-media img[data-hq] { transform: scale(1.12); }   /* 4:3 hqdefault 검은 띠 가림 */
+.feat-media:hover img[data-hq], .work-media:hover img[data-hq] { transform: scale(1.16); }
 .feat-media:hover, .work-media:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
 .feat-media:hover img, .work-media:hover img { transform: scale(1.04); }
 .feat-body { padding: 16px 2px 0; display: grid; gap: 8px; }
@@ -522,10 +524,10 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
   .nav-links::-webkit-scrollbar { display: none; }
   .nav-link { padding: 10px 12px; font-size: 15px; }
 
-  .hero--cinematic { display: block; min-height: 0; padding: 56px 0 32px; }
+  .hero--cinematic { display: flex; flex-direction: column; justify-content: flex-end; min-height: 78svh; padding: 120px 0 32px; }
   .hero-scrim { background: linear-gradient(180deg, rgba(10,10,12,0.72) 0%, rgba(10,10,12,0.5) 45%, rgba(10,10,12,0.92) 100%), linear-gradient(rgba(10,10,12,0.45), rgba(10,10,12,0.45)); }
   .hero--cinematic .hero-lede { margin-bottom: 24px; }
-  .hero--cinematic .stats { margin-top: 32px; }
+  .hero--cinematic .stats { margin-top: 36px; }
   .hero--cinematic .stat:nth-child(even) { border-left-color: rgba(255,255,255,0.14); }
   .hero--cinematic .stat:nth-child(-n+2) { border-bottom-color: rgba(255,255,255,0.14); }
   .stats { grid-template-columns: repeat(2, 1fr); }
@@ -533,8 +535,9 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
   .stat:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--hairline); }
   .stat:nth-child(-n+2) { border-bottom: 1px solid var(--hairline); }
 
-  .cta-row .btn { flex: 1 1 auto; }
-  .btn--ghost { flex: 0 1 auto; }
+  .cta-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .cta-row .btn { width: 100%; justify-content: center; white-space: nowrap; }
+  .cta-row .btn--ghost { grid-column: 1 / -1; }
 
   .filter-tabs {
     flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
@@ -544,9 +547,12 @@ button:hover > .play-btn { transform: translate(-50%, -50%) scale(1.08); backgro
 
   /* 대표작·전체 작업: 모바일도 2열(강조 카드 구분 없이), 카드 안 요소는 콤팩트하게 */
   .featured-grid, .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
-  .feat-card, .feat-card:nth-child(-n+2), .feat-card:first-child { grid-column: auto; }
-  .result-badge { left: 6px; top: 6px; max-width: calc(100% - 12px); padding: 3px 7px; font-size: 10px; }
-  .play-btn, .work-media .play-btn { width: 38px; height: 38px; padding: 11px 9px 11px 12px; }
+  .feat-card, .feat-card:nth-child(-n+2) { grid-column: auto; }
+  .feat-card:first-child { grid-column: 1 / -1; }   /* 7개: 1 + 2 + 2 + 2 */
+  .feat-card:first-child .feat-title { min-height: 0; }
+  .result-badge { left: 6px; top: 6px; max-width: calc(100% - 16px); padding: 2px 6px; font-size: 9.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .play-btn, .work-media .play-btn { width: 32px; height: 32px; padding: 9px 7px 9px 10px; }
+  .feat-card:first-child .play-btn { width: 44px; height: 44px; padding: 13px 11px 13px 15px; }
   .feat-body, .work-body { padding-top: 8px; gap: 5px; }
   .feat-cat, .work-cat { font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .feat-title, .feat-card:nth-child(-n+2) .feat-title, .work-title {
