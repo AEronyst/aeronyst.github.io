@@ -45,7 +45,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
 .career small{display:block;font-size:14px;color:var(--sub);margin-top:1px}
 .career time{font-size:13px;color:var(--sub);padding-top:3px;font-variant-numeric:tabular-nums}
 .foot{display:flex;gap:18px;align-items:center;margin-top:44px}
-.foot img{flex:none;width:112px;height:112px;padding:9px;background:#fff;border-radius:8px}
+.foot img{flex:none;width:176px;height:176px;padding:12px;image-rendering:pixelated;background:#fff;border-radius:8px}
 .foot p{font-size:14px;color:var(--sub);margin-bottom:4px}
 .foot a,.foot button{display:flex;align-items:center;min-height:40px;font-size:15px;font-weight:600;text-align:left}
 .bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line2);padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
@@ -79,11 +79,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
   </section>
 
   <div class="foot">
-    <img src="qr.png" id="qr" alt="QR" />
+    <img src="qr-contact.png" id="qr" alt="QR" />
     <div>
-      <p data-en="Scan to open this card">QR을 찍으면 이 명함이 열려요</p>
+      <p data-en="Scan to add me to your contacts">QR을 찍으면 연락처에 추가할 수 있어요</p>
       <button id="share" type="button" data-en="Share card">명함 공유</button>
-      <a id="png" href="card-qr.png" download="AErony_Studio_card.png" data-en="Save QR image">QR 이미지 저장</a>
+      <a id="png" href="card-contact-qr.png" download="AErony_Studio_contact.png" data-en="Save QR image">QR 이미지 저장</a>
     </div>
   </div>
 </main>
@@ -111,8 +111,8 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
     els.forEach(function (e) { e.textContent = e.dataset[l]; });
     document.querySelectorAll("[data-set]").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.set === l); });
     $("vcf").href = en ? "choi-jonghyun-en.vcf" : "choi-jonghyun.vcf";
-    $("png").href = en ? "card-qr-en.png" : "card-qr.png";
-    $("qr").src = en ? "qr-en.png" : "qr.png";
+    $("png").href = en ? "card-contact-qr-en.png" : "card-contact-qr.png";
+    $("qr").src = en ? "qr-contact-en.png" : "qr-contact.png";
     // data.js를 못 불러와도 이름·연락처·버튼은 그대로 쓰이도록 이력 칸만 숨깁니다
     var d = window.PORTFOLIO_DATA;
     $("careerBox").hidden = !d;
