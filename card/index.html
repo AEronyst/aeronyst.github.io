@@ -89,7 +89,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
 <script src="../data.js"></script>
 <script>
 (function () {
-  var KEY = "portfolio-lang", lang; // 포트폴리오와 같은 저장 값을 써서 넘어갈 때 언어가 이어집니다
+  var KEY = "card-lang", lang; // 방문자가 KO/EN을 직접 눌렀을 때만 저장합니다
   var $ = function (id) { return document.getElementById(id); };
   var t = function (v) { return typeof v === "string" ? v : v[lang]; };
   var els = [].slice.call(document.querySelectorAll("[data-en]"));
@@ -97,7 +97,6 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
 
   function apply(l) {
     lang = l; var en = l === "en";
-    try { localStorage.setItem(KEY, JSON.stringify(l)); } catch (e) {}
     document.documentElement.lang = l;
     document.title = en ? "Jonghyun Choi · AErony Studio" : "최종현 PD · AErony Studio";
     els.forEach(function (e) { e.textContent = e.dataset[l]; });
@@ -119,14 +118,17 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
     }));
   }
 
-  document.querySelectorAll("[data-set]").forEach(function (b) { b.onclick = function () { apply(b.dataset.set); }; });
-  var q = new URLSearchParams(location.search).get("lang"), saved;
-  try { saved = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
-  var pick = [q, saved].find(function (v) { return v === "ko" || v === "en"; });
-  apply(pick || ((navigator.language || "ko").toLowerCase().startsWith("ko") ? "ko" : "en"));
+  document.querySelectorAll("[data-set]").forEach(function (b) { b.onclick = function () {
+    apply(b.dataset.set);
+    // 포트폴리오로 넘어가도 고른 언어가 이어지도록 같이 저장
+    try { localStorage.setItem(KEY, lang); localStorage.setItem("portfolio-lang", JSON.stringify(lang)); } catch (e) {}
+  }; });
+  // 직접 고른 언어가 없으면 기기 언어: 한국어 기기는 한국어, 그 외는 영어
+  var saved; try { saved = localStorage.getItem(KEY); } catch (e) {}
+  apply(saved === "ko" || saved === "en" ? saved : /^ko/i.test(navigator.language || "") ? "ko" : "en");
 
   $("share").onclick = function () {
-    var btn = this, url = "https://aeronyst.github.io/card/" + (lang === "en" ? "?lang=en" : "");
+    var btn = this, url = "https://aeronyst.github.io/card/";
     if (navigator.share) { navigator.share({ title: document.title, url: url }).catch(function () {}); return; }
     if (!navigator.clipboard) { window.prompt(lang === "en" ? "Copy this link" : "이 주소를 복사하세요", url); return; }
     navigator.clipboard.writeText(url).then(function () {
