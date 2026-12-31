@@ -366,12 +366,12 @@ window.PORTFOLIO_DATA = {
       "title": { "ko": "드라마 · 영화 · 뮤직비디오", "en": "Drama · Film · MV" },
       "hue": 220, "cover": "covers/cat-drama.png", "filter": "drama",
       "items": [
-    // 디비전 제로 — 최종 편집·색보정본(DI)에서 내 담당 컷만 모은 하이라이트(현재 무음). 원본: Premiere 프로젝트 DZ_portfolio_highlight.prproj
+    // 디비전 제로 — 최종 편집·색보정본(DI)에서 내 담당 컷만 모은 하이라이트(12-31 대사·음악 넣음). 원본: Videos/DIVISION0_final/export/DZ_highlight_sound_v3.mp4
     {
       "id": "itm-drama-dz",
       "type": "video",
       "alsoIn": ["3d"], // 3D·AI 탭에도 함께 표시(「전체」에는 한 번만)
-      "url": "uploads/division-zero-highlight.mp4",
+      "url": "uploads/division-zero-highlight.mp4?v=2",
       "poster": "uploads/division-zero-poster.jpg",
       "title": { "ko": "AI 웹드라마 「디비전 제로」 · 곽정환 감독 · 담당 장면 하이라이트", "en": "AI Web Drama 'DIVISION 0' · Dir. Kwak Jung-hwan · My Scenes" },
       "role": { "ko": "AI 영상 생성·장면 연출·3D 블로킹", "en": "AI Video Generation · Scene Direction · 3D Blocking" },
