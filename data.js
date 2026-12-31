@@ -370,6 +370,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "itm-drama-dz",
       "type": "video",
+      "alsoIn": ["3d"], // 3D·AI 탭에도 함께 표시(「전체」에는 한 번만)
       "url": "uploads/division-zero-highlight.mp4",
       "poster": "uploads/division-zero-poster.jpg",
       "title": { "ko": "AI 웹드라마 「디비전 제로」 · 곽정환 감독 · 담당 장면 하이라이트", "en": "AI Web Drama 'DIVISION 0' · Dir. Kwak Jung-hwan · My Scenes" },
