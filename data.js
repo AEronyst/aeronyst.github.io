@@ -26,6 +26,11 @@ window.PORTFOLIO_DATA = {
       "video": "assets/showreel-bg.mp4",
       "poster": "assets/showreel-poster.jpg"
     },
+    // 휴대폰 첫 화면용 세로(4:5) 짧은 영상
+    "backgroundMobile": {
+      "video": "assets/m/reel.mp4",
+      "poster": "assets/m/reel.jpg"
+    },
     "showreel": {
       // 「전체 쇼릴 보기」: 자기소개 영상 → 쇼릴(Hero 배경과 같은 편집, BGM 포함). 언어별 파일
       "video": { "ko": "uploads/showreel-full-ko.mp4", "en": "uploads/showreel-full-en.mp4" },
@@ -100,6 +105,16 @@ window.PORTFOLIO_DATA = {
     "itm-3d-9",
     "itm-3d-10",
     "itm-3d-11"
+  ],
+  // 휴대폰 대표작 — 순서·장면 사진·짧은 이름(성과·역할은 각 작업 값을 그대로 사용)
+  "featuredMobile": [
+    { "id": "itm-drama-dz", "image": "assets/m/division-zero.jpg", "name": { "ko": "디비전 제로", "en": "DIVISION 0" } },
+    { "id": "itm-3d-10", "image": "assets/m/love.jpg", "name": { "ko": "천년의 사랑", "en": "A Thousand Years of Love" } },
+    { "id": "itm-etc-4", "image": "assets/m/kneeguard.jpg", "name": { "ko": "니가드키즈4", "en": "KneeGuardKids4" } },
+    { "id": "itm-ad-4", "image": "assets/m/cupholder.jpg", "name": { "ko": "클로버 멀티컵홀더", "en": "Clover Multi Cup Holder" } },
+    { "id": "itm-3d-9", "image": "assets/m/home.jpg", "name": { "ko": "내가 머물고 싶은 곳", "en": "A Place I Want to Stay" } },
+    { "id": "itm-etc-01", "image": "assets/m/ucc.jpg", "name": { "ko": "이젠 저희가 지켜내겠습니다", "en": "Korean War 70th Anniversary" } },
+    { "id": "itm-3d-11", "image": "assets/m/flex.jpg", "name": { "ko": "Just one cut", "en": "Just one cut" } }
   ],
   "workSection": {
     "title": { "ko": "전체 작업", "en": "All Works" },

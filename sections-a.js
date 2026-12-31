@@ -147,7 +147,7 @@
     );
   };
 
-  window.Hero = function Hero({ data, lang, openLightbox }) {
+  window.Hero = function Hero({ data, lang, openLightbox, noVideo }) {
     const hero = data.hero;
     const reel = hero.showreel;
     // 「전체 쇼릴 보기」 — 기존 라이트박스로 소리 포함 전체 쇼릴 재생(mp4가 있으면 mp4, 없으면 YouTube)
@@ -155,7 +155,7 @@
       ? { id: "showreel", type: "video", url: t(reel.video, lang), poster: reel.poster, title: reel.label }
       : reel.youtubeId ? { id: "showreel", type: "youtube", youtubeId: reel.youtubeId, title: reel.label } : null);
     return h("header", { className: "hero hero--cinematic" },
-      h(window.HeroBackground, { bg: hero.background }),
+      !noVideo && h(window.HeroBackground, { bg: hero.background }),
       h("div", { className: "container hero-inner" },
         h("div", { className: "hero-copy" },
           h("p", { className: "eyebrow" }, t(data.meta.name, lang), " · ", t(data.meta.role, lang)),
