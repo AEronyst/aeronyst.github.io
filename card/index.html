@@ -31,8 +31,13 @@ h1{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1.12;margin:
 .contact{margin-top:28px;border-top:1px solid var(--line2)}
 .contact div{display:flex;border-bottom:1px solid var(--line)}
 .contact a{display:flex;align-items:center;min-height:52px;font-size:17px}
-.contact a+a{flex:none;font-size:15px;color:var(--sub);padding-left:20px}
-.contact a:nth-child(2){margin-left:auto}
+.contact a:first-child{white-space:nowrap}
+.contact .ic{flex:none;position:relative;justify-content:center;align-self:center;width:40px;min-height:40px;border-radius:50%;background:var(--line2);margin-left:auto}
+.contact .ic+.ic{margin-left:12px}
+.ic:after{content:"";position:absolute;inset:-6px -2px} /* 누르는 영역 44x52, 버튼 사이 8px은 눌리지 않음 */
+.ic:active{opacity:.75}
+.ic svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ic span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
 .career{list-style:none}
 .career li{display:grid;grid-template-columns:1fr auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -48,6 +53,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
 .bar a{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 10px;border:1px solid var(--ink);border-radius:10px;font-weight:700;line-height:1.25;text-align:center}
 .bar a:first-child{background:#fff;color:#0c0c0d}
 .bar a:active{opacity:.75}
+.bar p{max-width:480px;margin:0 auto;padding:0 24px 12px;font-size:15px;font-weight:600;text-align:center}
 </style>
 </head>
 <body>
@@ -61,7 +67,9 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
   <p class="what" data-en="Ads · Drama · 3D · AI Film">광고 · 드라마 · 3D · AI 영상</p>
 
   <div class="contact">
-    <div><a href="tel:+821085764263" data-en="+82 10-8576-4263">010-8576-4263</a><a href="sms:+821085764263" data-en="Text">문자</a><a href="tel:+821085764263" data-en="Call">전화</a></div>
+    <div><a href="tel:+821085764263" data-en="+82 10-8576-4263">010-8576-4263</a>
+      <a class="ic" href="sms:+821085764263"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span data-en="Text">문자</span></a>
+      <a class="ic" href="tel:+821085764263"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-en="Call">전화</span></a></div>
     <div><a href="mailto:aeronyst@gmail.com">aeronyst@gmail.com</a></div>
   </div>
 
@@ -80,7 +88,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
   </div>
 </main>
 
-<div class="bar"><div>
+<div class="bar"><p id="hint" role="status" hidden data-en="Open the file to save my contact">내려받은 파일을 열면 연락처에 저장돼요</p><div>
   <!-- download 속성을 넣지 않아야 아이폰에서 연락처 추가 화면이 바로 열립니다 -->
   <a id="vcf" href="choi-jonghyun.vcf" data-en="Save contact">연락처 저장</a>
   <a href="../" data-en="View portfolio">포트폴리오 보기</a>
@@ -127,6 +135,9 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:44px 0 8px}
   // 직접 고른 언어가 없으면 기기 언어: 한국어 기기는 한국어, 그 외는 영어
   var saved; try { saved = localStorage.getItem(KEY); } catch (e) {}
   apply(saved === "ko" || saved === "en" ? saved : /^ko/i.test(navigator.language || "") ? "ko" : "en");
+
+  // 안드로이드는 웹에서 연락처 추가 화면을 바로 열 수 없어 다음 단계를 알려 줍니다
+  $("vcf").addEventListener("click", function () { if (/Android/i.test(navigator.userAgent)) $("hint").hidden = false; });
 
   $("share").onclick = function () {
     var btn = this, url = "https://aeronyst.github.io/card/";
